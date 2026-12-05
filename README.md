@@ -37,6 +37,12 @@
 ![VSCode](https://img.shields.io/badge/Visual_Studio-0078d7?style=for-the-badge&logo=visual%20studio&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-<p> <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/username=jayanand05&layout=compact&langs_count=20" alt="Top Languages"/> </p>
+<p align="left">
+  <img
+    height="300"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=jayanand05&layout=donut-vertical&langs_count=8&theme=tokyonight&hide_border=true"
+    alt="Language Radar"
+  />
+</p>
 
 <p><img align="center" src="https://streak-stats.demolab.com?user=jayanand05&theme=tokyonight&hide_border=true" alt="jayanand05" /></p>
