@@ -39,4 +39,4 @@
 
 <p> <img align="center" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/username=jayanand05&layout=compact&langs_count=20" alt="Top Languages"/> </p>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jayanand05&" alt="jayanand05" /></p>
+<p><img align="center" src="https://streak-stats.demolab.com?user=jayanand05&theme=tokyonight&hide_border=true" alt="jayanand05" /></p>
